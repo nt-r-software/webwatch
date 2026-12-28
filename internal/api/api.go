@@ -16,9 +16,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/nt-r-software/webwatch-phase1-fsrvt/internal/monitor"
-	"github.com/nt-r-software/webwatch-phase1-fsrvt/internal/netguard"
-	"github.com/nt-r-software/webwatch-phase1-fsrvt/internal/store"
+	"github.com/nt-r-software/webwatch/internal/monitor"
+	"github.com/nt-r-software/webwatch/internal/netguard"
+	"github.com/nt-r-software/webwatch/internal/store"
 )
 
 //go:embed web

@@ -2,6 +2,10 @@
 
 A small self-hosted monitor for public websites, written in Go with SQLite.
 
+| Desktop | Mobile |
+| --- | --- |
+| ![Dashboard with invented demo data](docs/screenshots/desktop.png) | <img src="docs/screenshots/mobile.png" alt="Dashboard on mobile" width="220"> |
+
 - HTTP/HTTPS checks with timeout and concurrency limit
 - Status, latency, history and TLS certificate expiry
 - Responsive dashboard with a "How it works" page
