@@ -72,3 +72,7 @@ Tests use local mock servers: a fake resolver and dialer route a "public" name t
 ## Not included yet
 
 Authentication, alerts/notifications, editing monitors, custom ports or methods, content checks, and data export.
+
+## License
+
+[MIT](LICENSE)
